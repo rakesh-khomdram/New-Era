@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEW ERA</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: white;
+      color: #202A3A;
+      text-align: center;
+    }
+    header {
+      padding: 35px 15px;
+      color: #1677FF;
+      font-size: 30px;
+      font-weight: bold;
+    }
+    h2 { color: #1677FF; }
+    button {
+      background: #1677FF;
+      color: white;
+      border: 0;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-size: 17px;
+    }
+    .feed { margin: 25px; padding: 20px;
+      border: 1px solid #ddd; border-radius: 14px; }
+  </style>
+</head>
+<body>
+  <header>NEW ERA</header>
+  <h2>A New World. A New Connection.</h2>
+  <p>Connect with people around the world.</p>
+  <button>Get Started</button>
+  <div class="feed">
+    <h3>Welcome to NEW ERA! 🌍</h3>
+    <p>Your new social world starts here.</p>
+  </div>
+</body>
+</html>
